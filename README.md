@@ -47,7 +47,7 @@ Original concepts, written material, terminology, and framework structures remai
 
 Repository history, commit identifiers, and externally anchored cryptographic hashes may be used to establish the existence and integrity of specific versions of this material at verifiable points in time.
 
-**© 2026 [Author / Rights Holder]. All rights reserved.**
+**© 2026 Aritheia L. (4ritheia). All rights reserved.**
 
 ---
 
