@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img" aria-label="Ecosystems Thinking to Break Systems, Overnight Paradigm Overhaul, by Aritheia L.">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&amp;family=Space+Grotesk:wght@400;500&amp;display=swap');
+    .title { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 124px; fill: #1b1722; letter-spacing: -2px; }
+    .sub   { font-family: 'Fraunces', Georgia, serif; font-style: italic; font-weight: 400; font-size: 38px; fill: #1b1722; }
+    .disc  { font-family: 'Fraunces', Georgia, serif; font-style: italic; font-weight: 400; font-size: 25px; fill: #5a5466; }
+    .tag   { font-family: 'Space Grotesk', Arial, sans-serif; font-weight: 400; font-size: 30px; fill: #5a5466; }
+    .by    { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 42px; fill: #1b1722; }
+    .pub   { font-family: 'Space Grotesk', Arial, sans-serif; font-weight: 400; font-size: 22px; fill: #5a5466; }
+  </style>
+
+  <rect width="1024" height="1536" fill="#efe6d2"/>
+
+  <!-- Title block -->
+  <text class="title" x="88" y="250">Ecosystems</text>
+  <text class="title" x="88" y="380">Thinking</text>
+  <text class="title" x="88" y="510">to Break</text>
+  <text class="title" x="88" y="640">Systems</text>
+  <text class="sub" x="92" y="725">Overnight Paradigm Overhaul</text>
+  <text class="disc" x="92" y="772">(No promises on piece assembly shortcuts)</text>
+
+  <!-- Prism + refraction: the one bold move -->
+  <g fill="none" stroke-linecap="butt">
+    <!-- incoming white-ink beam -->
+    <line x1="0" y1="985" x2="409" y2="940" stroke="#1b1722" stroke-width="5"/>
+    <!-- refracted rays, bleeding off the right edge -->
+    <line x1="531" y1="940" x2="1024" y2="872" stroke="#e7c878" stroke-width="12"/>
+    <line x1="531" y1="940" x2="1024" y2="934" stroke="#d878a5" stroke-width="12"/>
+    <line x1="531" y1="940" x2="1024" y2="996" stroke="#8c6cff" stroke-width="12"/>
+    <line x1="531" y1="940" x2="1024" y2="1058" stroke="#63d2d0" stroke-width="12"/>
+    <!-- prism -->
+    <polygon points="470,830 360,1030 580,1030" fill="#efe6d2" stroke="#1b1722" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Footer -->
+  <text class="tag" x="92" y="1272">A life-first way of seeing the systems we share.</text>
+
+  <text class="by" x="92" y="1420">Aritheia L.</text>
+  <text class="pub" x="92" y="1462">A Prismatic Outlier publication</text>
+</svg>
